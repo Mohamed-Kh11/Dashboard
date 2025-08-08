@@ -1,0 +1,182 @@
+{
+  "HomePage": {
+    "title": "اهلا بكم",
+    "content": "انتقل لصفحة المحتوى",
+    "Overview": "البيانات",
+    "Courses": "المقررات",
+    "Grades": "الدرجات",
+    "Schedules": "الجداول",
+    "Settings": "الإعدادات",
+    "Welcome": "مرحباً",
+    "Mohamed Khaled": "محمد خالد",
+    "Sign Out": "تسجيل خروج",
+    "Home": "الرئيسية",
+    "Owner": "برنامج هندسة الميكاترونيات والروبوتات الصناعية",
+    "rights": "جميع الحقوق محفوظة.",
+    "Welcome Back, Mohamed": "اهلاً بعودتك, محمد !",
+    "stay connected": " بوابتك الطلابية هي مصدر المعلومات الرسمي — لا تنس زيارتها بانتظام.",
+    "Program regulations": "لائحة البرنامج",
+    "Fees & Payments": "دفع الرسوم"
+  },
+  "Overview": {
+    "personalInfo": "بيانات شخصية",
+    "contactInfo": "بيانات التواصل",
+    "academicInfo": "بيانات اكاديمية",
+    "title": "نظرة عامة على الطالب",
+    "student": "طالب",
+    "name": "الاسم",
+    "birthDate": "تاريخ الميلاد",
+    "grade": "الصف",
+    "yearOfEnrollment": "سنة الالتحاق",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "address": "العنوان",
+    "loading": "جاري التحميل...",
+    "nationalId": "الرقم القومي",
+    "gender": "النوع",
+    "Male": "ذكر",
+    "Female": "أنثى",
+    "guardianName": "اسم ولي الأمر",
+    "guardianPhone": "هاتف ولي الأمر",
+    "enrollmentStatus": "حالة القيد",
+    "Active": "مُسجل",
+    "Inactive": "غير مُسجل",
+    "currentTerm": "الفصل الحالي",
+    "program": "البرنامج الدراسي",
+    "Computer Science": "علوم الحاسوب",
+    "Business Administration": "إدارة الأعمال",
+    "gpa": "المعدل التراكمي",
+    "Mechatronics Engineering": "هندسة الميكاترونيات",
+    "Ahmed Khaled": "أحمد خالد"
+  },
+  "Nav": {
+    "Notifications": "الإشعارات",
+    "Your fees were successfully paid": "تم دفع الرسوم بنجاح",
+    "You passed the Mechanics test": "لقد نجحت في اختبار الميكانيكا",
+    "New announcement available": "يوجد إعلان جديد",
+    "2 hours ago": "منذ ساعتين",
+    "Yesterday": "أمس",
+    "3 days ago": "منذ 3 أيام",
+    "No notifications": "لا يوجد تنبيهات"
+  },
+  "CoursesPage": {
+    "title": "الدورات الدراسية",
+    "Introduction to Mechatronics": "مقدمة في الميكاترونكس",
+    "Fundamentals of Robotics": "أساسيات الروبوتات",
+    "Digital Logic Design": "تصميم المنطق الرقمي",
+    "Microcontrollers and Embedded Systems": "المتحكمات الدقيقة والأنظمة المدمجة",
+    "Mechanical Design": "التصميم الميكانيكي",
+    "Sensors and Actuators": "المستشعرات والمشغلات",
+    "Control Systems": "أنظمة التحكم",
+    "Automation and PLCs": "الأتمتة والـ PLCs",
+    "Electrical Machines": "الآلات الكهربائية",
+    "Artificial Intelligence in Robotics": "الذكاء الاصطناعي في الروبوتات",
+    "Machine Vision": "رؤية الآلة",
+    "Kinematics and Dynamics": "الحركية والديناميكا",
+    "Power Electronics": "إلكترونيات القوى",
+    "Robot Operating Systems (ROS)": "نظام تشغيل الروبوت (ROS)",
+    "Industrial Robotics": "الروبوتات الصناعية",
+    "Mobile Robotics": "الروبوتات المتنقلة",
+    "Human-Robot Interaction": "التفاعل بين الإنسان والروبوت",
+    "Machine Learning for Engineers": "التعلم الآلي للمهندسين",
+    "Fluid Mechanics": "ميكانيكا الموائع",
+    "Thermodynamics": "الديناميكا الحرارية",
+    "CAD/CAM": "التصميم والتصنيع بمساعدة الحاسوب",
+    "Structural Analysis": "التحليل الإنشائي",
+    "Computer Vision": "الرؤية الحاسوبية",
+    "Real-time Systems": "الأنظمة في الوقت الفعلي",
+    "Ethics in Engineering": "أخلاقيات الهندسة",
+    "Engineering Mathematics": "الرياضيات الهندسية",
+    "Heat Transfer": "انتقال الحرارة",
+    "Data Acquisition Systems": "أنظمة جمع البيانات",
+    "Biomedical Robotics": "الروبوتات الطبية الحيوية",
+    "Project Management for Engineers": "إدارة المشاريع للمهندسين",
+    "My Courses": "المقررات الدراسية",
+    "completed": "مكتملة",
+    "current": "قيد الدراسة",
+    "remaining": "متبقية",
+    "Grades Overview": "نظرة عامة على الدرجات",
+    "Semester": "الفصل الدراسي",
+    "Semester GPA": "المعدل الفصلي",
+    "Overall GPA": "المعدل التراكمي",
+    "weeklySchedule": "جدول المحاضرات الأسبوعي",
+    "testSchedule": "جدول الاختبارات (يونيو)",
+    "Sunday": "الأحد",
+    "Monday": "الإثنين",
+    "Tuesday": "الثلاثاء",
+    "Wednesday": "الأربعاء",
+    "Thursday": "الخميس"
+  },
+  "Grades": {
+    "Grades Overview": "نظرة عامة على الدرجات",
+    "Semester": "الفصل الدراسي",
+    "Semester GPA": "المعدل الفصلي",
+    "Overall GPA": "المعدل التراكمي"
+  },
+  "Schedules": {
+    "weeklySchedule": "جدول المحاضرات الأسبوعي",
+    "testSchedule": "جدول الاختبارات (يونيو)"
+  },
+  "Regulations": {
+    "title":"اللائحة",
+    "programDuration": {
+      "title": "مدة البرنامج",
+      "description": "المدة الاعتيادية للبرنامج هي ٤ سنوات دراسية (٨ فصول دراسية)، ويمكن تمديدها حتى ٦ سنوات في حالات خاصة بموافقة الجامعة."
+    },
+    "studyLoad": {
+      "title": "العبء الدراسي والتسجيل",
+      "description": "يجب على الطالب تسجيل عدد لا يقل عن ١٢ ساعة معتمدة ولا يزيد عن ١٨ ساعة معتمدة في الفصل الدراسي الواحد. تجاوز الحد الأقصى يتطلب موافقة أكاديمية."
+    },
+    "grading": {
+      "title": "نظام التقييم",
+      "description": "يعتمد النظام على مقياس المعدل التراكمي من ٤.٠. يجب ألا يقل المعدل التراكمي للتخرج عن ٢.٠."
+    },
+    "attendance": {
+      "title": "سياسة الحضور",
+      "description": "يجب على الطالب حضور ما لا يقل عن ٧٥٪ من المحاضرات والأنشطة. عدم الالتزام قد يؤدي إلى الحرمان من دخول الامتحان النهائي."
+    },
+    "assessment": {
+      "title": "التقييم والامتحانات",
+      "description": "يتم تقييم الطالب من خلال الاختبارات القصيرة، الواجبات، الامتحان النصفي، والامتحان النهائي، والذي يشكل ما لا يقل عن ٤٠٪ من الدرجة النهائية."
+    },
+    "passing": {
+      "title": "النجاح وإعادة المقررات",
+      "description": "للنجاح في المقرر، يجب الحصول على ٥٠٪ على الأقل في كل من أعمال الفصل والامتحان النهائي. المقررات الراسبة يجب إعادتها."
+    },
+    "probation": {
+      "title": "الإنذار الأكاديمي",
+      "description": "الطالب الذي يقل معدله التراكمي عن ٢.٠ يوضع تحت الإنذار الأكاديمي. الاستمرار في الأداء المنخفض قد يؤدي إلى الفصل الأكاديمي."
+    },
+    "summer": {
+      "title": "الفصل الصيفي",
+      "description": "الفصل الصيفي اختياري ويتميز بقصر مدته. يمكن للطالب تسجيل ما يصل إلى ٩ ساعات معتمدة خلاله."
+    },
+    "graduation": {
+      "title": "متطلبات التخرج",
+      "description": "للتخرج، يجب على الطالب إتمام جميع المقررات المطلوبة، والحصول على معدل تراكمي لا يقل عن ٢.٠، واستيفاء متطلبات التدريب أو الخدمة المجتمعية إن وجدت."
+    },
+    "withdrawal": {
+      "title": "الانسحاب وتأجيل الدراسة",
+      "description": "يمكن للطالب الانسحاب من المقررات خلال أول ٨ أسابيع من الفصل. يسمح بتأجيل الدراسة لأسباب مقبولة وبموافقة مسبقة."
+    },
+    "integrity": {
+      "title": "النزاهة الأكاديمية",
+      "description": "الغش، والانتحال، وتزوير البيانات تُعد مخالفات أكاديمية وتؤدي إلى عقوبات قد تشمل الرسوب أو الفصل المؤقت أو النهائي."
+    },
+    "transfer": {
+      "title": "التحويل من جامعات أخرى",
+      "description": "يتم تقييم الساعات المحولة بناءً على محتوى المقررات وتوافقها مع البرنامج. يجب إكمال ما لا يقل عن ٥٠٪ من الساعات المعتمدة داخل الجامعة."
+    }
+  },
+  "SignIn": {
+  "title": "تسجيل الدخول",
+  "email": "البريد الإلكتروني",
+  "password": "كلمة المرور",
+  "remember": "تذكرني",
+  "submit": "دخول",
+  "loading": "جارٍ تسجيل الدخول...",
+  "invalidCredentials": "البريد أو كلمة المرور غير صحيحة.",
+  "serverError": "حدث خطأ. حاول مرة أخرى."
+}
+
+}

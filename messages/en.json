@@ -1,0 +1,181 @@
+{
+  "HomePage": {
+    "title": "Hello world!",
+    "content": "Go to the about page",
+    "Overview": "Overview",
+    "Courses": "Courses",
+    "Grades": "Grades",
+    "Schedules": "Schedule",
+    "Settings": "Settings",
+    "Welcome": "Welcome",
+    "Mohamed Khaled": "Mohamed Khaled",
+    "Sign Out": "Sign Out",
+    "Home": "Home",
+    "Owner": "Mechatronics Department",
+    "rights": "All rights reserved.",
+    "Welcome Back, Mohamed": "Welcome back, Mohamed",
+    "stay connected": "Stay connected — check your student portal regularly.",
+    "Program regulations": "Program regulations",
+    "Fees & Payments": "Fees & Payments"
+  },
+  "Overview": {
+    "personalInfo": "Personal Info",
+    "contactInfo": "Contact Info",
+    "academicInfo": "Academic Info",
+    "title": "Student Overview",
+    "student": "Student",
+    "name": "Name",
+    "birthDate": "Birth Date",
+    "grade": "Grade",
+    "yearOfEnrollment": "Year of Enrollment",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "loading": "Loading...",
+    "nationalId": "National ID",
+    "gender": "Gender",
+    "Male": "Male",
+    "Female": "Female",
+    "guardianName": "Guardian Name",
+    "guardianPhone": "Guardian Phone",
+    "enrollmentStatus": "Enrollment Status",
+    "Active": "Active",
+    "Inactive": "Inactive",
+    "currentTerm": "Current Term",
+    "program": "Program",
+    "Computer Science": "Computer Science",
+    "Business Administration": "Business Administration",
+    "gpa": "GPA",
+    "Mechatronics Engineering": "Mechatronics Engineering",
+    "Ahmed Khaled": "Ahmed Khaled"
+  },
+  "Nav": {
+    "Notifications": "Notifications",
+    "Your fees were successfully paid": "Your fees were successfully paid",
+    "You passed the Mechanics test": "You passed the Mechanics test",
+    "New announcement available": "New announcement available",
+    "2 hours ago": "2 hours ago",
+    "Yesterday": "Yesterday",
+    "3 days ago": "3 days ago",
+    "No notifications": "No notifications"
+  },
+  "CoursesPage": {
+    "title": "My Courses",
+    "Introduction to Mechatronics": "Introduction to Mechatronics",
+    "Fundamentals of Robotics": "Fundamentals of Robotics",
+    "Digital Logic Design": "Digital Logic Design",
+    "Microcontrollers and Embedded Systems": "Microcontrollers and Embedded Systems",
+    "Mechanical Design": "Mechanical Design",
+    "Sensors and Actuators": "Sensors and Actuators",
+    "Control Systems": "Control Systems",
+    "Automation and PLCs": "Automation and PLCs",
+    "Electrical Machines": "Electrical Machines",
+    "Artificial Intelligence in Robotics": "Artificial Intelligence in Robotics",
+    "Machine Vision": "Machine Vision",
+    "Kinematics and Dynamics": "Kinematics and Dynamics",
+    "Power Electronics": "Power Electronics",
+    "Robot Operating Systems (ROS)": "Robot Operating Systems (ROS)",
+    "Industrial Robotics": "Industrial Robotics",
+    "Mobile Robotics": "Mobile Robotics",
+    "Human-Robot Interaction": "Human-Robot Interaction",
+    "Machine Learning for Engineers": "Machine Learning for Engineers",
+    "Fluid Mechanics": "Fluid Mechanics",
+    "Thermodynamics": "Thermodynamics",
+    "CAD/CAM": "CAD/CAM",
+    "Structural Analysis": "Structural Analysis",
+    "Computer Vision": "Computer Vision",
+    "Real-time Systems": "Real-time Systems",
+    "Ethics in Engineering": "Ethics in Engineering",
+    "Engineering Mathematics": "Engineering Mathematics",
+    "Heat Transfer": "Heat Transfer",
+    "Data Acquisition Systems": "Data Acquisition Systems",
+    "Biomedical Robotics": "Biomedical Robotics",
+    "Project Management for Engineers": "Project Management for Engineers",
+    "My Courses": "My Courses",
+    "completed": "Completed",
+    "current": "Currently Studying",
+    "remaining": "Remaining",
+    "Grades Overview": "Grades Overview",
+    "Semester": "Semester",
+    "Semester GPA": "Semester GPA",
+    "Overall GPA": "Overall GPA",
+    "weeklySchedule": "Weekly Lecture Schedule",
+    "testSchedule": "Tests Schedule (June)",
+    "Sunday": "Sunday",
+    "Monday": "Monday",
+    "Tuesday": "Tuesday",
+    "Wednesday": "Wednesday",
+    "Thursday": "Thursday"
+  },
+  "Grades": {
+    "Grades Overview": "Grades Overview",
+    "Semester": "Semester",
+    "Semester GPA": "Semester GPA",
+    "Overall GPA": "Overall GPA"
+  },
+  "Schedules": {
+    "weeklySchedule": "Weekly Lecture Schedule",
+    "testSchedule": "Test Schedule (June)"
+  },
+  "Regulations": {
+    "title": "Regulations",
+    "programDuration": {
+      "title": "Program Duration",
+      "description": "The standard duration is 4 academic years (8 semesters), extendable up to 6 years under special conditions."
+    },
+    "studyLoad": {
+      "title": "Study Load & Registration",
+      "description": "Students must register for a minimum of 12 and a maximum of 18 credit hours per semester. Overload is subject to approval."
+    },
+    "grading": {
+      "title": "Grading System",
+      "description": "Grades are based on a 4.0 GPA scale. A minimum of 2.0 cumulative GPA is required for graduation."
+    },
+    "attendance": {
+      "title": "Attendance Policy",
+      "description": "Students must attend at least 75% of scheduled classes. Falling below this may lead to disqualification from the final exam."
+    },
+    "assessment": {
+      "title": "Assessment & Exams",
+      "description": "Courses are assessed through quizzes, assignments, midterms, and a final exam. Final exam weight is at least 40%."
+    },
+    "passing": {
+      "title": "Passing & Retaking",
+      "description": "A minimum of 50% in both coursework and final exam is required to pass. Failed courses must be repeated."
+    },
+    "probation": {
+      "title": "Academic Probation",
+      "description": "A GPA below 2.0 results in probation. Continued low performance may lead to dismissal."
+    },
+    "summer": {
+      "title": "Summer Semester",
+      "description": "Summer courses are optional and have a shorter duration. Students may take up to 9 credit hours."
+    },
+    "graduation": {
+      "title": "Graduation Requirements",
+      "description": "To graduate, a student must complete all required courses, maintain a GPA ≥ 2.0, and fulfill internship and service requirements if applicable."
+    },
+    "withdrawal": {
+      "title": "Withdrawal & Postponement",
+      "description": "Students may withdraw from courses within the first 8 weeks. Postponement of study is allowed with valid reasons and approval."
+    },
+    "integrity": {
+      "title": "Academic Integrity",
+      "description": "Plagiarism, cheating, or falsification result in disciplinary actions, which may include course failure or suspension."
+    },
+    "transfer": {
+      "title": "Transfer Students",
+      "description": "Transferred credits are subject to evaluation. A minimum of 50% of credits must be completed at this institution."
+    }
+  },
+  "SignIn": {
+    "title": "Sign In",
+    "email": "Email Address",
+    "password": "Password",
+    "remember": "Remember me",
+    "submit": "Sign In",
+    "loading": "Signing in...",
+    "invalidCredentials": "Invalid email or password.",
+    "serverError": "Something went wrong. Please try again."
+  }
+}

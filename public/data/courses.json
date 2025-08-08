@@ -1,0 +1,28 @@
+[
+  { "id": 1, "title": "Introduction to Mechatronics", "status": "completed", "grade": "A" },
+  { "id": 2, "title": "Fundamentals of Robotics", "status": "completed", "grade": "A-" },
+  { "id": 3, "title": "Digital Logic Design", "status": "completed", "grade": "A" },
+
+  { "id": 4, "title": "Microcontrollers and Embedded Systems", "status": "completed", "grade": "A" },
+  { "id": 5, "title": "Mechanical Design", "status": "completed", "grade": "A", "semester": 2 },
+  { "id": 9, "title": "Electrical Machines", "status": "completed", "grade": "A-" },
+
+  { "id": 11, "title": "Machine Vision", "status": "completed", "grade": "A-" },
+  { "id": 14, "title": "Robot Operating Systems (ROS)", "status": "completed", "grade": "A-" },
+  { "id": 15, "title": "Industrial Robotics", "status": "completed", "grade": "B+" },
+
+  { "id": 17, "title": "Human-Robot Interaction", "status": "completed", "grade": "A-" },
+  { "id": 19, "title": "Fluid Mechanics", "status": "completed", "grade": "B+" },
+  { "id": 20, "title": "Thermodynamics", "status": "completed", "grade": "B+" },
+
+  { "id": 6, "title": "Sensors and Actuators", "status": "current" },
+  { "id": 7, "title": "Control Systems", "status": "current" },
+  { "id": 8, "title": "Automation and PLCs", "status": "current" },
+
+  { "id": 10, "title": "Artificial Intelligence in Robotics", "status": "remaining" },
+  { "id": 12, "title": "Kinematics and Dynamics", "status": "remaining" },
+  { "id": 13, "title": "Power Electronics", "status": "remaining" },
+  { "id": 16, "title": "Mobile Robotics", "status": "remaining" },
+  { "id": 18, "title": "Machine Learning for Engineers", "status": "remaining" },
+  { "id": 21, "title": "CAD/CAM", "status": "remaining" }
+]

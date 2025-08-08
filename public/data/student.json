@@ -1,0 +1,17 @@
+{
+  "name": "Mohamed Khaled",
+  "birthDate": "2007-09-15",
+  "grade": "11",
+  "yearOfEnrollment": "2021",
+  "email": "mohamed@example.com",
+  "phone": "+201234567890",
+  "address": "Cairo, Egypt",
+  "nationalId": "30109151234567",
+  "gender": "Male",
+  "guardianName": "Ahmed Khaled",
+  "guardianPhone": "+201234567891",
+  "enrollmentStatus": "Active",
+  "currentTerm": "Term 1 - 2025",
+  "program": "Mechatronics Engineering",
+  "gpa": "3.7"
+}

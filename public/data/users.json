@@ -1,0 +1,14 @@
+[
+  {
+    "email": "student@example.com",
+    "password": "123456"
+  },
+  {
+    "email": "mecha@university.edu",
+    "password": "mechatronics2025"
+  },
+  {
+    "email":"mohamed@gmail.com",
+    "password":"12345678"
+  }
+]

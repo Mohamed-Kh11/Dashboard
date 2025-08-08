@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins/poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/poppins/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cairo";
+  src: url("/fonts/cairo/Cairo-Medium.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cairo";
+  src: url("/fonts/cairo/Cairo-Bold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+.greenGradient {
+  background-image: linear-gradient(to bottom, #34d399, #059669);
+}
+.greenGradient2 {
+  background-image: linear-gradient(to right, #34d399, #059669);
+}
+.fawry-Yellow{
+  background-color: #fed502;
+}
+
+.stripe-L::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 4px; /* or 1px depending on your design */
+  background-color: white;
+}
+.stripe-R::before {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 4px; /* or 1px depending on your design */
+  background-color: white;
+}
+
+
+
+@media (max-width: 770px) {
+  .stripe-L::before {
+    left: -15px;
+  }
+  .stripe-R::before {
+    right: -15px;
+  }
+}
