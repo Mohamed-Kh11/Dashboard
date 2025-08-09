@@ -37,10 +37,10 @@ export default function Overview() {
   return (
     <div
       dir={locale === 'ar' ? 'rtl' : 'ltr'}
-      className={`w-full md:max-h-[90svh] p-6 md:p-[22px] bg-white rounded-xl shadow-xl flex flex-col md:flex-row gap-6 overflow-y-auto ${locale === 'en' ? 'font-[Poppins]' : 'font-[Cairo]'}`}
+      className={`w-full md:max-h-[90svh] p-6 md:p-[22px] bg-white rounded-xl shadow-xl flex flex-col lg:flex-row gap-6 overflow-y-auto ${locale === 'en' ? 'font-[Poppins]' : 'font-[Cairo]'}`}
     >
       {/* Left Column: Main Profile Info */}
-      <div className="md:w-1/3 flex flex-col items-center text-center p-6 greenGradient text-white rounded-xl shadow-lg">
+      <div className="lg:w-1/3 flex flex-col items-center text-center p-6 greenGradient text-white rounded-xl shadow-lg">
         <FaUserCircle className="text-8xl mb-4" />
         <h1 className="text-3xl font-bold mb-1">{name}</h1>
         <div className="bg-emerald-500 w-full rounded-md p-4 mt-auto">
@@ -58,7 +58,7 @@ export default function Overview() {
       </div>
 
       {/* Right Column: Detailed Information */}
-      <div className="md:w-2/3 flex flex-col gap-4 ">
+      <div className="lg:w-2/3 flex flex-col gap-4 ">
         {/* Contact Information Card */}
         <Card title={t('contactInfo')}>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 overflow-y-hidden ">
